@@ -1,4 +1,10 @@
-# Document Conversion API & SDKs
+<h1 align="center">GroupDocs.Conversion</h1>
+
+<h3 align="center">Powerful Document Conversion API for 80+ File Formats</h1>
+
+<p align="center">
+  <strong>GroupDocs.Conversion</strong> is an enterprise-grade document conversion API. Convert 80+ file formats (PDF, Word, Excel, PowerPoint, images, email, CAD, HTML, Visio, Project, and more) with high fidelity, flexible page selection, watermarking, caching, and security options for server-side and embedded workflows.
+</p>
 
 [![Product Page](https://img.shields.io/badge/Product%20Page-2865E0?style=for-the-badge&logo=appveyor&logoColor=white)](https://products.groupdocs.com/conversion/)
 [![Docs](https://img.shields.io/badge/Docs-2865E0?style=for-the-badge&logo=Hugo&logoColor=white)](https://docs.groupdocs.com/conversion/)
@@ -9,16 +15,16 @@
 [![Support](https://img.shields.io/badge/Support-2865E0?style=for-the-badge&logo=Discourse&logoColor=white)](https://forum.groupdocs.com/c/conversion)
 [![Temp License](https://img.shields.io/badge/Temp%20License-2865E0?style=for-the-badge&logo=rocket&logoColor=white)](https://purchase.groupdocs.com/temporary-license)
 
-**GroupDocs.Conversion** is an enterprise-grade document conversion API. Convert 80+ file formats (PDF, Word, Excel, PowerPoint, images, email, CAD, HTML, Visio, Project, and more) with high fidelity, flexible page selection, watermarking, caching, and security options for server-side and embedded workflows.
 
-## 📰 Latest Conversion News & Updates
+
+## Latest Conversion News & Updates
 * Published [GroupDocs.Conversion 25.12](https://www.nuget.org/packages/GroupDocs.Conversion/) on NuGet and Maven — performance boosts for PDF/Office to PDF, better fonts fallback, and leaner HTML output.
 * Added sample flows for **DOCX to PDF with watermarks** and **CAD to PDF** in .NET examples.
 * New guides on page-range conversion, caching, and password-protected documents at [GroupDocs.Conversion Blog](https://blog.groupdocs.com/category/conversion/).
 
-## 📂 Supported Platforms & Repository Groups
+## Supported Platforms & Repository Groups
 
-### 🌐 .NET Document Conversion (C#, ASP.NET, WinForms)
+### .NET Document Conversion (C#, ASP.NET, WinForms)
 High-performance APIs for converting Office, PDF, images, CAD, email, HTML, Visio, and Project documents on .NET Framework and .NET Core.
 * **[GroupDocs.Conversion-for-.NET](https://github.com/groupdocs-conversion/GroupDocs.Conversion-for-.NET)**: Core API with advanced conversion options, caching, and watermarking.
 * **[Live Demos](https://github.com/groupdocs-conversion/GroupDocs.Conversion-for-.NET/tree/master/Demos/LiveDemos)**: UI samples powering the hosted demo apps.
@@ -36,7 +42,7 @@ using (Converter converter = new Converter("sample.docx"))
 }
 ```
 
-### ☕ Java Document Conversion (Maven, Spring Boot)
+### Java Document Conversion (Maven, Spring Boot)
 Native Java library for high-fidelity conversions across Office, PDF, images, email, CAD, HTML, and more.
 * **[GroupDocs.Conversion-for-Java](https://github.com/groupdocs-conversion/GroupDocs.Conversion-for-Java)**: Full Java API with page-level control, watermarking, and caching hooks.
 
@@ -49,7 +55,7 @@ try (Converter converter = new Converter("report.xlsx")) {
 }
 ```
 
-### 🟩 Node.js Document Conversion (Node.js via Java)
+### Node.js Document Conversion (Node.js via Java)
 Cross-platform Node.js integration wrapping the Java engine for unified conversions in JavaScript apps.
 * **[GroupDocs.Conversion-for-Node.js-via-Java](https://github.com/groupdocs-conversion/GroupDocs.Conversion-for-Node.js-via-Java)**: Runnable Node.js samples for Office/PDF/image conversions.
 
@@ -66,7 +72,7 @@ async function run() {
 run().catch(console.error);
 ```
 
-### 🐍 Python Document Conversion (Python via .NET)
+### Python Document Conversion (Python via .NET)
 Python scripts powered by the .NET engine for batch conversions and automation.
 * **[GroupDocs.Conversion-for-Python-via-.NET](https://github.com/groupdocs-conversion/GroupDocs.Conversion-for-Python-via-.NET)**: Python API for Office, PDF, image, email, and CAD conversion tasks.
 
