@@ -18,7 +18,8 @@
 
 
 ## Latest Conversion News & Updates
-* Published [GroupDocs.Conversion 25.12](https://www.nuget.org/packages/GroupDocs.Conversion/) on NuGet and Maven — performance boosts for PDF/Office to PDF, better fonts fallback, and leaner HTML output.
+* **NEW:** Released [GroupDocs.Conversion.Mcp](https://www.nuget.org/packages/GroupDocs.Conversion.Mcp) — an MCP server that lets AI agents (Claude, Cursor, GitHub Copilot) convert documents **locally**; files never leave your machine. [Get started](https://docs.groupdocs.com/conversion/mcp/).
+* Published [GroupDocs.Conversion 26.6](https://www.nuget.org/packages/GroupDocs.Conversion/) for .NET on NuGet — the latest engine release.
 * Added sample flows for **DOCX to PDF with watermarks** and **CAD to PDF** in .NET examples.
 * New guides on page-range conversion, caching, and password-protected documents at [GroupDocs.Conversion Blog](https://blog.groupdocs.com/category/conversion/).
 
@@ -87,6 +88,22 @@ with Converter("slides.pdf") as converter:
     converter.convert("slides-page-{0}.jpg", options)
 ```
 
+### MCP Server for AI Agents (Claude, Cursor, Copilot)
+Let AI agents convert documents through the GroupDocs engine — **locally over MCP**; no uploads, no cloud, works in evaluation mode out of the box and with your existing license.
+* **[GroupDocs.Conversion.Mcp](https://github.com/groupdocs-conversion/GroupDocs.Conversion.Mcp)**: The MCP server (MIT) — one-click IDE install buttons, Docker image, NuGet tool.
+* **[GroupDocs.Mcp.Installer](https://github.com/groupdocs/GroupDocs.Mcp.Installer)**: Cross-platform installer — wizard, per-client registration (Claude Desktop, Claude Code, VS Code, VS 2022, Cursor, Windsurf, Cline, Codex), and post-install verification.
+* **[GroupDocs.Conversion.Mcp.Tests](https://github.com/groupdocs-conversion/GroupDocs.Conversion.Mcp.Tests)**: Integration suite that verifies every published release on Linux/macOS/Windows.
+
+```bash
+# Install and run in one command (.NET 10), then just ask your agent:
+dnx GroupDocs.Conversion.Mcp --yes
+```
+
+> "Convert every DOCX in my /reports folder to PDF."
+> "Turn report.pdf into Markdown for my knowledge base."
+
+📘 [MCP documentation](https://docs.groupdocs.com/conversion/mcp/) · 📦 [NuGet](https://www.nuget.org/packages/GroupDocs.Conversion.Mcp) · 🐳 [Docker](https://github.com/orgs/groupdocs-conversion/packages/container/package/conversion-net-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.groupdocs-conversion/groupdocs-conversion-mcp)
+
 ### Business Use-Cases
 * **PDF/Office to PDF/A for compliance:** Standardize outputs for archiving and e-discovery.
 * **Bid & proposal packaging:** Merge sources to PDF, add watermarks, and lock outputs.
@@ -113,5 +130,5 @@ with Converter("slides.pdf") as converter:
 
 ## 🏷️ Tags
 
-`document-conversion` `file-converter-api` `pdf-to-word` `word-to-pdf` `excel-to-pdf` `ppt-to-pdf` `pdf-to-jpg` `html-to-pdf` `email-to-pdf` `cad-to-pdf` `docx-to-pdf` `pdf-to-docx` `batch-document-conversion` `server-side-conversion` `document-automation` `high-fidelity-conversion` `page-range-conversion` `watermarking-during-conversion` `conversion-sdk`
+`mcp` `mcp-server` `ai-agents` `document-conversion` `file-converter-api` `pdf-to-word` `word-to-pdf` `excel-to-pdf` `ppt-to-pdf` `pdf-to-jpg` `html-to-pdf` `email-to-pdf` `cad-to-pdf` `docx-to-pdf` `pdf-to-docx` `batch-document-conversion` `server-side-conversion` `document-automation` `high-fidelity-conversion` `page-range-conversion` `watermarking-during-conversion` `conversion-sdk`
 
