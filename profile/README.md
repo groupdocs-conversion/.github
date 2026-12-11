@@ -18,7 +18,7 @@
 
 
 ## Latest Conversion News & Updates
-* **NEW:** Released [GroupDocs.Conversion.Mcp](https://www.nuget.org/packages/GroupDocs.Conversion.Mcp) — an MCP server that lets AI agents (Claude, Cursor, GitHub Copilot) convert documents **locally**; files never leave your machine. [Get started](https://docs.groupdocs.com/conversion/mcp/).
+* **NEW:** Released [GroupDocs.Conversion.Mcp](https://www.nuget.org/packages/GroupDocs.Conversion.Mcp) — an MCP server that lets AI agents (Claude, Cursor, GitHub Copilot) convert documents **locally**; files never leave your machine. [Get started](https://products.groupdocs.com/conversion/mcp/).
 * Published [GroupDocs.Conversion 26.6](https://www.nuget.org/packages/GroupDocs.Conversion/) for .NET on NuGet — the latest engine release.
 * Added sample flows for **DOCX to PDF with watermarks** and **CAD to PDF** in .NET examples.
 * New guides on page-range conversion, caching, and password-protected documents at [GroupDocs.Conversion Blog](https://blog.groupdocs.com/category/conversion/).
@@ -102,7 +102,7 @@ dnx GroupDocs.Conversion.Mcp --yes
 > "Convert every DOCX in my /reports folder to PDF."
 > "Turn report.pdf into Markdown for my knowledge base."
 
-📘 [MCP documentation](https://docs.groupdocs.com/conversion/mcp/) · 📦 [NuGet](https://www.nuget.org/packages/GroupDocs.Conversion.Mcp) · 🐳 [Docker](https://github.com/orgs/groupdocs-conversion/packages/container/package/conversion-net-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.groupdocs-conversion/groupdocs-conversion-mcp)
+🌐 [Product page](https://products.groupdocs.com/conversion/mcp/) · 📘 [MCP documentation](https://docs.groupdocs.com/conversion/mcp/) · 📦 [NuGet](https://www.nuget.org/packages/GroupDocs.Conversion.Mcp) · 🐳 [Docker](https://github.com/orgs/groupdocs-conversion/packages/container/package/conversion-net-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.groupdocs-conversion/groupdocs-conversion-mcp) · [All GroupDocs MCP servers](https://docs.groupdocs.com/total/mcp/servers/)
 
 ### Business Use-Cases
 * **PDF/Office to PDF/A for compliance:** Standardize outputs for archiving and e-discovery.
