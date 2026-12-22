@@ -1,9 +1,9 @@
 <h1 align="center">GroupDocs.Conversion</h1>
 
-<h3 align="center">Powerful Document Conversion API for 80+ File Formats</h1>
+<h3 align="center">Powerful Document Conversion API for 170+ File Formats</h1>
 
 <p align="center">
-  <strong>GroupDocs.Conversion</strong> is an enterprise-grade document conversion API. Convert 80+ file formats (PDF, Word, Excel, PowerPoint, images, email, CAD, HTML, Visio, Project, and more) with high fidelity, flexible page selection, watermarking, caching, and security options for server-side and embedded workflows.
+  <strong>GroupDocs.Conversion</strong> is an enterprise-grade document conversion API. Convert 170+ file formats (PDF, Word, Excel, PowerPoint, images, email, CAD, HTML, Visio, Project, and more) with high fidelity, flexible page selection, watermarking, caching, and security options for server-side and embedded workflows.
 </p>
 
 [![Product Page](https://img.shields.io/badge/Product%20Page-2865E0?style=for-the-badge&logo=appveyor&logoColor=white)](https://products.groupdocs.com/conversion/)
@@ -19,7 +19,8 @@
 
 ## Latest Conversion News & Updates
 * **NEW:** Released [GroupDocs.Conversion.Mcp](https://www.nuget.org/packages/GroupDocs.Conversion.Mcp) — an MCP server that lets AI agents (Claude, Cursor, GitHub Copilot) convert documents **locally**; files never leave your machine. [Get started](https://products.groupdocs.com/conversion/mcp/).
-* Published [GroupDocs.Conversion 26.6](https://www.nuget.org/packages/GroupDocs.Conversion/) for .NET on NuGet — the latest engine release.
+* Released [GroupDocs.Conversion for Node.js via Java 26.12](https://www.npmjs.com/package/@groupdocs/groupdocs.conversion) on npm.
+* Published [GroupDocs.Conversion 26.11](https://www.nuget.org/packages/GroupDocs.Conversion/) for .NET on NuGet.
 * Added sample flows for **DOCX to PDF with watermarks** and **CAD to PDF** in .NET examples.
 * New guides on page-range conversion, caching, and password-protected documents at [GroupDocs.Conversion Blog](https://blog.groupdocs.com/category/conversion/).
 
@@ -66,7 +67,7 @@ const groupdocs = require('@groupdocs/groupdocs.conversion');
 
 async function run() {
   const converter = new groupdocs.Converter('contract.pdf');
-  const options = new groupdocs.DocxConvertOptions();
+  const options = new groupdocs.WordProcessingConvertOptions();
   await converter.convert('contract.docx', options);
 }
 
@@ -114,7 +115,7 @@ dnx GroupDocs.Conversion.Mcp --yes
 ---
 
 ## ✅ API Key Features & Benefits
-* **80+ formats**: DOCX, PDF, XLSX, PPTX, HTML, MSG/EML, CAD, Visio, Project, images.
+* **170+ formats**: DOCX, PDF, XLSX, PPTX, HTML, MSG/EML, CAD, Visio, Project, images.
 * **High fidelity**: Preserve layout, fonts, images, vector graphics, and metadata.
 * **Page control**: Convert specific pages, ranges, or N consecutive pages.
 * **Watermark & protect**: Add text/image watermarks; handle password-protected files.
